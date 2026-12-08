@@ -9,6 +9,7 @@
  */
 
 // first case me hamne man liya he p>q ;
+// main trick of this question is that for LCA of BST the root->val>p->val && root->val<q->val; and if root->val>p->val lft me usse search karenge hamne p ko bad man rakha he vice versa. 
 class Solution {
         TreeNode* ans=NULL;
         void solve(TreeNode* root,TreeNode* p,TreeNode* q){
