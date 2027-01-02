@@ -14,7 +14,6 @@ public:
     int minDepth(TreeNode* root) {
         if(root==NULL)return 0;
         if(root->left ==NULL && root->right==NULL)return 1;
-        int depth=INT_MAX;
         int right=minDepth(root->right);
         int left=minDepth(root->left);
         if(left==0)return right+1;
